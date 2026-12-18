@@ -1,0 +1,6 @@
+{
+  "name": "TechBridge Technical Consultants Directory",
+  "description": "A directory connecting businesses with fractional CTOs, technical consultants, senior developers, and freelancers for architecture reviews, advisory, and project delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
